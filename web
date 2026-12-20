@@ -1,0 +1,13 @@
+Lyric Gemini Auto
+Gemini API key (chỉ lưu trong trình duyệt của bạn)
+
+Model
+gemini-2.5-flash
+Video hoặc âm thanh (.mp4 .mov .mp3 .wav .m4a)
+
+1. Phân tích bằng Gemini
+
+Lời + mốc giây (sửa tự do, định dạng [mm:ss.s] lời)
+Bù thời gian (giây, ví dụ -0.3 nếu chữ hiện trễ)
+
+2. Bắt đầu (đếm ngược 3-2-1 rồi chạy)
